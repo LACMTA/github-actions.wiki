@@ -16,6 +16,8 @@ The high level categories should stay the same.  Some categories' values should 
 
 ## Use Cases
 
-Repo: [metro-dot-net](https://github.com/LACMTA/metro-dot-net/)
+### metro-dot-net
+
+[metro-dot-net repository](https://github.com/LACMTA/metro-dot-net/)
 
 This repository uses labels heavily and is our initial test case to work out labeling needs.  It's used to capture and display information from the contractor's (The Glue's) Jira board.
