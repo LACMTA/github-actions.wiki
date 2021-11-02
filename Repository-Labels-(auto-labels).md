@@ -1,3 +1,5 @@
+[auto-labels](https://github.com/LACMTA/github-actions/tree/main/auto-labels)
+
 Each of our labels have two parts: a category and a value.
 
 The high level categories should stay the same.  Some categories' values should be adjusted depending on the project.
